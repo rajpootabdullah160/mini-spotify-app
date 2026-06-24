@@ -1,0 +1,2 @@
+Favorites|Track1:C:/Users/pc/source/repos/ConsoleApplication6/assets/track1.ogg,Track2:C:/Users/pc/source/repos/ConsoleApplication6/assets/track2.ogg
+Chill Vibes|Track3:C:/Users/pc/source/repos/ConsoleApplication6/assets/track3.wav,Track4:C:/Users/pc/source/repos/ConsoleApplication6/assets/track4.ogg
